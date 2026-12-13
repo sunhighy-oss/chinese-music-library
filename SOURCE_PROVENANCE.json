@@ -1,0 +1,18 @@
+{
+  "source_project": "phone-assistant local author workspace",
+  "export_version": "v0.1.0",
+  "files": [
+    {
+      "source": "assistant/media.py",
+      "exported_as": "phone_media/media.py",
+      "source_sha256": "8337408e9b7a41fc66898d04307bddbbd2f59d670beedc10ba2896cac6052171"
+    },
+    {
+      "source": "assistant/selection.py",
+      "exported_as": "phone_media/selection.py",
+      "source_sha256": "ec70fdcad0f6163e39cab11d4659ed219da9f4dd020711d1ab5e69f0d18df466"
+    }
+  ],
+  "adaptations": "CLI, documentation, tests and public defaults added in exported copy only; original project unchanged",
+  "third_party_code_vendored": false
+}
