@@ -4,12 +4,12 @@
   "owner": "sunhighy-oss",
   "repository_name": "chinese-music-library",
   "planned_url": "https://github.com/sunhighy-oss/chinese-music-library",
-  "public_url": null,
-  "published": false,
+  "public_url": "https://github.com/sunhighy-oss/chinese-music-library",
+  "published": true,
   "scope": "本地索引、简繁转换/全文与近似检索、别名、选择、显式播放及可恢复字节去重。",
   "license": "Apache-2.0 for project code; external components retain their licenses",
   "validation": "passed_with_explicit_limits",
-  "github_actions": "not_run",
+  "github_actions": "not_verified",
   "device_validation": "not_performed_for_this_export",
   "original_app_modified": false,
   "local_tests": {
@@ -20,5 +20,8 @@
     "errors": 0
   },
   "android_sdk_build": "not_applicable",
-  "android_lint": "not_applicable"
+  "android_lint": "not_applicable",
+  "release_url": "https://github.com/sunhighy-oss/chinese-music-library/releases/tag/v0.1.0",
+  "published_tag": "v0.1.0",
+  "tag_commit": "de2ff5f3a7b622c6f4b5128052ab547fabf752a4"
 }
